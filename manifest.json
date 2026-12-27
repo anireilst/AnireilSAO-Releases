@@ -7,7 +7,7 @@
     {
       "name": "anireil-sao-0.7.0.jar",
       "version": "0.7.0",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/v0.8.0/anireil-sao-0.8.0.jar",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/0.8.0/anireil-sao-0.8.0.jar",
       "sha256": "8F565CEEB8F99FC28BAAA462ADE037D611C3351F291F004066BD5DF7EB117BA4",
       "required": true
     }
