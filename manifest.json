@@ -68,7 +68,14 @@
       "name": "Mod Menu",
       "description": "Удобное меню установленных модов в игре",
       "category": "Интерфейс",
-      "default_enabled": false
+      "default_enabled": true
+    },
+    {
+      "id": "zoomify",
+      "name": "Zoomify",
+      "description": "Приближение камеры в игре",
+      "category": "Утилиты",
+      "default_enabled": true
     }
   ]
 }
