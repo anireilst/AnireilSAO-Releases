@@ -2,7 +2,7 @@
   "minecraft": "1.21.11",
   "fabric_loader": "0.18.4",
   "server_ip": "sao.minehost.gg",
-  "launcher_version": "0.2.5",
+  "launcher_version": "0.3.0",
   "mods": [
     {
       "name": "anireil-sao-1.0.0.jar",
