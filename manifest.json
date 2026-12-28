@@ -3,7 +3,6 @@
   "fabric_loader": "0.18.4",
   "server_ip": "sao.minehost.gg",
   "launcher_version": "0.2.5",
-  "launcher_download_url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/anireilsao-launcher.exe",
   "mods": [
     {
       "name": "anireil-sao-1.0.0.jar",
@@ -18,57 +17,6 @@
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/fabric-api-0.141.7-1.21.11.jar",
       "sha256": "63BCF20CF433FD6EADE427BE0303827B0B84C2BC48669A40037276C5E339C6BE",
       "required": true
-    }
-  ],
-  "optional_mods": [
-    {
-      "id": "sodium",
-      "name": "Sodium",
-      "description": "Мощная оптимизация рендера и FPS",
-      "category": "Оптимизация",
-      "default_enabled": true
-    },
-    {
-      "id": "iris",
-      "name": "Iris Shaders",
-      "description": "Поддержка шейдеров поверх Sodium",
-      "category": "Графика",
-      "default_enabled": false
-    },
-    {
-      "id": "lithium",
-      "name": "Lithium",
-      "description": "Оптимизация физики и тиков",
-      "category": "Оптимизация",
-      "default_enabled": true
-    },
-    {
-      "id": "ferrite-core",
-      "name": "FerriteCore",
-      "description": "Снижение потребления ОЗУ",
-      "category": "Оптимизация",
-      "default_enabled": true
-    },
-    {
-      "id": "immediatelyfast",
-      "name": "ImmediatelyFast",
-      "description": "Ускорение UI и 2D-рендера",
-      "category": "Оптимизация",
-      "default_enabled": false
-    },
-    {
-      "id": "entityculling",
-      "name": "Entity Culling",
-      "description": "Не рисует невидимых мобов и сундуки",
-      "category": "Оптимизация",
-      "default_enabled": false
-    },
-    {
-      "id": "modmenu",
-      "name": "Mod Menu",
-      "description": "Удобное меню установленных модов в игре",
-      "category": "Интерфейс",
-      "default_enabled": false
     }
   ]
 }
