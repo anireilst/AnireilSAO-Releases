@@ -2,7 +2,8 @@
   "minecraft": "1.21.11",
   "fabric_loader": "0.18.4",
   "server_ip": "sao.minehost.gg",
-  "launcher_version": "0.3.0",
+  "launcher_version": "0.3.1",
+  "launcher_download_url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/3.1.0/AnireilSAO.Launcher_0.3.1_x64-setup.exe",
   "mods": [
     {
       "name": "anireil-sao-1.0.0.jar",
@@ -18,5 +19,6 @@
       "sha256": "63BCF20CF433FD6EADE427BE0303827B0B84C2BC48669A40037276C5E339C6BE",
       "required": true
     }
-  ]
+  ],
+  "optional_mods": []
 }
