@@ -5,17 +5,17 @@
   "launcher_version": "0.2.0",
   "mods": [
     {
-      "name": "fabric-api-0.141.7-1.21.11.jar",
-      "version": "0.141.7",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/fabric-api-0.141.7-1.21.11.jar",
-      "sha256": "63BCF20CF433FD6EADE427BE0303827B0B84C2BC48669A40037276C5E339C6BE",
-      "required": true
-    },
-    {
       "name": "anireil-sao-1.0.0.jar",
       "version": "1.0.0",
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/anireil-sao-1.0.0.jar",
       "sha256": "5EA12A87974AFBD29AA0E01DE96DA25476120C757011FCF36C074C9D1185F8F6",
+      "required": true
+    },
+    {
+      "name": "fabric-api-0.141.7-1.21.11.jar",
+      "version": "0.141.7",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/fabric-api-0.141.7-1.21.11.jar",
+      "sha256": "63BCF20CF433FD6EADE427BE0303827B0B84C2BC48669A40037276C5E339C6BE",
       "required": true
     }
   ]
