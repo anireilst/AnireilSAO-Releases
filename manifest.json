@@ -2,7 +2,7 @@
   "minecraft": "1.21.11",
   "fabric_loader": "0.18.4",
   "server_ip": "sao.minehost.gg",
-  "launcher_version": "1.0.0",
+  "launcher_version": "0.2.0",
   "launcher_download_url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/anireilsao-launcher.exe",
   "mods": [
     {
@@ -20,5 +20,62 @@
       "required": true
     }
   ],
-  "optional_mods": []
+  "optional_mods": [
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "description": "Мощная оптимизация рендера и FPS",
+      "category": "Оптимизация",
+      "default_enabled": true
+    },
+    {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "description": "Поддержка шейдеров поверх Sodium",
+      "category": "Графика",
+      "default_enabled": false
+    },
+    {
+      "id": "lithium",
+      "name": "Lithium",
+      "description": "Оптимизация физики и тиков",
+      "category": "Оптимизация",
+      "default_enabled": true
+    },
+    {
+      "id": "ferrite-core",
+      "name": "FerriteCore",
+      "description": "Снижение потребления ОЗУ",
+      "category": "Оптимизация",
+      "default_enabled": true
+    },
+    {
+      "id": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "description": "Ускорение UI и 2D-рендера",
+      "category": "Оптимизация",
+      "default_enabled": false
+    },
+    {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "description": "Не рисует невидимых мобов и сундуки",
+      "category": "Оптимизация",
+      "default_enabled": false
+    },
+    {
+      "id": "modmenu",
+      "name": "Mod Menu",
+      "description": "Удобное меню установленных модов в игре",
+      "category": "Интерфейс",
+      "default_enabled": true
+    },
+    {
+      "id": "zoomify",
+      "name": "Zoomify",
+      "description": "Удобный мод для приближение",
+      "category": "Утилиты",
+      "default_enabled": true
+    }
+  ]
 }
