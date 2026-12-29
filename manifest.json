@@ -1,6 +1,6 @@
 {
   "minecraft": "1.21.11",
-  "fabric_loader": "0.18.4",
+  "fabric_loader": "0.19.5",
   "server_ip": "sao.minehost.gg",
   "launcher_version": "0.3.2",
   "launcher_download_url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/0.3.2/AnireilSAO.Launcher_0.3.2_x64-setup.exe",
