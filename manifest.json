@@ -18,7 +18,12 @@
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/fabric-api-0.141.7-1.21.11.jar",
       "sha256": "63BCF20CF433FD6EADE427BE0303827B0B84C2BC48669A40037276C5E339C6BE",
       "required": true
-    }
+    },
+      "name": "anireilsao-cursors-1.0.0.jar",
+      "version": "1.0.0",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/anireilsao-cursors-1.0.0.jar",
+      "sha256": "48863AAA108C0BFDC592B7BA87C3957B16B0D5E184FE1FE17813460303D9781F",
+      "required": true
   ],
   "optional_mods": [
     {
