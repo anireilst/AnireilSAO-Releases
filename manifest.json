@@ -82,7 +82,7 @@
       "name": "JEI",
       "description": "Просмотреть товары и рецепты",
       "category": "Утилиты, библиотеки",
-      "default_enabled": true
+      "default_enabled": false
     }
   ]
 }
