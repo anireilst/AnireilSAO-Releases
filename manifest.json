@@ -83,6 +83,20 @@
       "description": "Просмотреть товары и рецепты",
       "category": "Утилиты, библиотеки",
       "default_enabled": false
+    },
+    {
+      "id": "xaeros-minimap",
+      "name": "Xaero's Minimap",
+      "description": "Отображает карту окружающего мира, игроков, мобов и сущностей в углу экрана.",
+      "category": "Приключения, Передвижение, Утилиты",
+      "default_enabled": false
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "description": "Улучшения в сфере жилищного строительства и городского развития, связанные с обеспечением продовольствием и борьбой с голодом.",
+      "category": "Еда, Утилиты",
+      "default_enabled": false
     }
   ]
 }
