@@ -76,6 +76,13 @@
       "description": "Приближение камеры в игре",
       "category": "Утилиты",
       "default_enabled": true
+    },
+    {
+      "id": "jei",
+      "name": "JEI",
+      "description": "Просмотреть товары и рецепты",
+      "category": "Утилиты, библиотеки",
+      "default_enabled": true
     }
   ]
 }
