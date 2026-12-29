@@ -97,6 +97,20 @@
       "description": "Улучшения в сфере жилищного строительства и городского развития, связанные с обеспечением продовольствием и борьбой с голодом.",
       "category": "Еда, Утилиты",
       "default_enabled": false
+    },
+    {
+      "id": "simple-voice-chat",
+      "name": "Simple Voice Chat",
+      "description": "Рабочий голосовой чат в Minecraft!",
+      "category": "Приключения, Социальные, Утилиты",
+      "default_enabled": false
+    },
+    {
+      "id": "lambdynamiclights",
+      "name": "LambDynamicLights - Dynamic Lights",
+      "description": "Добавляет динамическое освещение в Minecraft, являясь самым функциональным и оптимизированным модом на динамическое освещение.",
+      "category": "Приключения, Оформление, Утилиты",
+      "default_enabled": false
     }
   ]
 }
