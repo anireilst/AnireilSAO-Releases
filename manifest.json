@@ -32,6 +32,13 @@
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.1/anireil-sao-assets-1.0.0.jar",
       "sha256": "1054384F5EB31E554C90C1D344A0B185F92B26BDBF4556BED0AB5EBD4C8F6A5D",
       "required": true
+    },
+    {
+      "name": "ridgeback-fabric-1.21.11",
+      "version": "1.0.0",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.1/ridgeback-fabric-1.21.11.jar",
+      "sha256": "EDF765B4103D53731C83741C8886F3B47D00D07423824D8BCB9CD6F9BC8933BE",
+      "required": true
     }
   ],
   "optional_mods": [
