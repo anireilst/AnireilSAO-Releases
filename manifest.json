@@ -6,10 +6,10 @@
   "launcher_download_url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/0.3.6/AnireilSAO.Launcher_0.3.6_x64-setup.exe",
   "mods": [
     {
-      "name": "anireil-sao-1.0.2.jar",
+      "name": "anireil-sao-1.0.4.jar",
       "version": "1.0.2",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/anireil-sao-1.0.2.jar",
-      "sha256": "bfd60aac7dcdd80c4aea9e7bcc1c2ff7c7f8de141e6b271681fd94d216ba84dd",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.4/anireil-sao-1.0.4.jar",
+      "sha256": "72b97f8abf0f481c5c884ec34e9561b94426dc84182f1cf6c63f4ff6614b7a6b",
       "required": true
     },
     {
