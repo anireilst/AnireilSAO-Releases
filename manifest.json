@@ -7,7 +7,7 @@
   "mods": [
     {
       "name": "anireil-sao-1.0.4.jar",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.4/anireil-sao-1.0.4.jar",
       "sha256": "72b97f8abf0f481c5c884ec34e9561b94426dc84182f1cf6c63f4ff6614b7a6b",
       "required": true
