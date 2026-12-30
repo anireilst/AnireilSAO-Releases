@@ -8,8 +8,8 @@
     {
       "name": "anireil-sao-1.0.2.jar",
       "version": "1.0.2",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.1/anireil-sao-1.0.2.jar",
-      "sha256": "4B4EE137ACB725540C432E8639E7372CF34D2D8754D516BE1046700DAACB3FAA",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/anireil-sao-1.0.2.jar",
+      "sha256": "bfd60aac7dcdd80c4aea9e7bcc1c2ff7c7f8de141e6b271681fd94d216ba84dd",
       "required": true
     },
     {
