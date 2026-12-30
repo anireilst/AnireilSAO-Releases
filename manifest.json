@@ -20,10 +20,10 @@
       "required": true
     },
     {
-      "name": "anireilsao-cursors-1.1.0.jar",
+      "name": "anireilsao-cursors-1.2.0.jar",
       "version": "1.1.0",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/anireilsao-cursors-1.1.0.jar",
-      "sha256": "817e89aebd02987121bd39046ac4b8691e02344eb31b68ddb1f15b4d984d4b76",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/anireilsao-cursors-1.2.0.jar",
+      "sha256": "6c224303ed7796c87519f09a61e255dd2db77aa777b86864e7dde4765bab48c8",
       "required": true
     },
     {
