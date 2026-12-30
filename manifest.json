@@ -15,7 +15,7 @@
     {
       "name": "fabric-api-0.141.7-1.21.11.jar",
       "version": "0.141.7",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.0/fabric-api-0.141.7-1.21.11.jar",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.1/fabric-api-0.141.7-1.21.11.jar",
       "sha256": "63BCF20CF433FD6EADE427BE0303827B0B84C2BC48669A40037276C5E339C6BE",
       "required": true
     },
