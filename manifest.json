@@ -36,7 +36,7 @@
     {
       "name": "ridgeback-fabric-1.21.11",
       "version": "1.0.0",
-      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.1/ridgeback-fabric-1.21.11.jar",
+      "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/ridgeback-fabric-1.21.11.jar",
       "sha256": "EDF765B4103D53731C83741C8886F3B47D00D07423824D8BCB9CD6F9BC8933BE",
       "required": true
     }
