@@ -21,7 +21,7 @@
     },
     {
       "name": "anireilsao-cursors-1.2.0.jar",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/anireilsao-cursors-1.2.0.jar",
       "sha256": "6c224303ed7796c87519f09a61e255dd2db77aa777b86864e7dde4765bab48c8",
       "required": true
@@ -35,7 +35,7 @@
     },
     {
       "name": "ridgeback-fabric-1.21.11.jar",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "url": "https://github.com/anireilst/AnireilSAO-Releases/releases/download/1.0.2/ridgeback-fabric-1.21.11.jar",
       "sha256": "EDF765B4103D53731C83741C8886F3B47D00D07423824D8BCB9CD6F9BC8933BE",
       "required": true
@@ -115,7 +115,7 @@
     {
       "id": "appleskin",
       "name": "AppleSkin",
-      "description": "Улучшения в сфере жилищного строительства и городского развития, связанные с обеспечением продовольствием и борьбой с голодом.",
+      "description": "Показывает сытость и восстановление голода от еды",
       "category": "Еда, Утилиты",
       "default_enabled": false
     },
